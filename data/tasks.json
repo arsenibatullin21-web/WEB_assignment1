@@ -1,0 +1,47 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "title": "Prepare slides",
+    "description": "Sample task",
+    "status": "todo",
+    "dueDate": "2027-01-25",
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "title": "Review lecture",
+    "description": "Sample task",
+    "status": "todo",
+    "dueDate": "2027-01-25",
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "title": "Practice Node.js",
+    "description": "Sample task",
+    "status": "todo",
+    "dueDate": "2027-01-25",
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "title": "Test API",
+    "description": "Sample task",
+    "status": "todo",
+    "dueDate": "2027-01-25",
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000005",
+    "title": "Write README",
+    "description": "Sample task",
+    "status": "done",
+    "dueDate": "2027-01-25",
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  }
+]
