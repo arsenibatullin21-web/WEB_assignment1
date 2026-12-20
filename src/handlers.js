@@ -2,7 +2,7 @@ const { randomUUID } = require('node:crypto');
 const { validate } = require('./validate');
 const { parseBody, sendJson, fail } = require('./utils');
 const config = require('./config');
-const endpoints = ['GET /', 'GET /api/tasks?status=todo', 'GET /api/tasks/:id', 'POST /api/tasks', 'PUT /api/tasks/:id', 'PATCH /api/tasks/:id', 'DELETE /api/tasks/:id'];
+const endpoints = ['GET /', 'GET /api/courses?level=beginner', 'GET /api/courses/:id', 'POST /api/courses', 'PUT /api/courses/:id', 'PATCH /api/courses/:id', 'DELETE /api/courses/:id'];
 function createHandlers(storage) {
   return {
     info: (_req, res) => sendJson(res, 200, { data: { ...config, endpoints } }),
