@@ -8,7 +8,7 @@ function createHandlers(storage) {
     info: (_req, res) => sendJson(res, 200, { data: { ...config, endpoints } }),
     list: async (_req, res, url) => {
       let records = await storage.transaction(async records => records);
-      if (url.searchParams.has('status')) records = records.filter(record => typeof record.status === 'string' && record.status.toLowerCase() === url.searchParams.get('status').toLowerCase());
+      if (url.searchParams.has('level')) records = records.filter(record => typeof record.level === 'string' && record.level.toLowerCase() === url.searchParams.get('level').toLowerCase());
       sendJson(res, 200, { count: records.length, data: records });
     },
     get: async (_req, res, _url, id) => {
