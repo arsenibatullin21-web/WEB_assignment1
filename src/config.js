@@ -1,7 +1,7 @@
 module.exports = {
-  fullName: 'Arsen Ibatullin',
+  fullName: 'Arsen Ibatulliin',
   group: 'SE-2535',
-  variant: 0,
-  variantConfirmed: false,
-  resource: 'tasks'
+  variant: 6,
+  variantConfirmed: true,
+  resource: 'courses'
 };

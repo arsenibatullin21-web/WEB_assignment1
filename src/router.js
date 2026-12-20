@@ -1,39 +1,19 @@
 const { fail } = require('./utils');
-
 function createRouter(handlers) {
-  async function route(req, res) {
+  return async (req, res) => {
     const url = new URL(req.url, 'http://localhost');
-    const path = url.pathname;
-    const method = req.method;
-
-    if (path === '/') {
-      if (method === 'GET') return handlers.info(req, res);
-      return fail(res, 405, 'Method not allowed', undefined, { Allow: 'GET' });
+    let methods;
+    let id;
+    if (url.pathname === '/') methods = { GET: handlers.info };
+    else if (url.pathname === '/api/courses') methods = { GET: handlers.list, POST: handlers.create };
+    else {
+      const match = /^\/api\/courses\/([^/]+)$/.exec(url.pathname);
+      if (!match) return fail(res, 404, 'Route not found');
+      try { id = decodeURIComponent(match[1]); } catch { return fail(res, 400, 'Invalid URL encoding'); }
+      methods = { GET: handlers.get, PUT: handlers.update, PATCH: handlers.update, DELETE: handlers.remove };
     }
-
-    if (path === '/api/tasks') {
-      if (method === 'GET') return handlers.list(req, res, url);
-      if (method === 'POST') return handlers.create(req, res);
-      return fail(res, 405, 'Method not allowed', undefined, { Allow: 'GET, POST' });
-    }
-
-    // /api/tasks/123 -> ['', 'api', 'tasks', '123']
-    const parts = path.split('/');
-    if (parts.length === 4 && parts[1] === 'api' && parts[2] === 'tasks' && parts[3] !== '') {
-      let id;
-      try {
-        id = decodeURIComponent(parts[3]);
-      } catch {
-        return fail(res, 400, 'Invalid URL encoding');
-      }
-      if (method === 'GET') return handlers.get(req, res, id);
-      if (method === 'PUT') return handlers.replace(req, res, id);
-      if (method === 'PATCH') return handlers.patch(req, res, id);
-      if (method === 'DELETE') return handlers.remove(req, res, id);
-      return fail(res, 405, 'Method not allowed', undefined, { Allow: 'GET, PUT, PATCH, DELETE' });
-    }
-    return fail(res, 404, 'Route not found');
-  }
-  return route;
+    if (!Object.hasOwn(methods, req.method)) return fail(res, 405, 'Method not allowed', undefined, { Allow: Object.keys(methods).join(', ') });
+    await methods[req.method](req, res, url, id);
+  };
 }
 module.exports = { createRouter };
