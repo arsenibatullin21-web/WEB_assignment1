@@ -22,7 +22,7 @@ function createHandlers(storage) {
       const now = new Date().toISOString();
       const record = { ...data, id: randomUUID(), createdAt: now, updatedAt: now };
       await storage.transaction(async (records, save) => { records.push(record); await save(records); });
-      sendJson(res, 201, { data: record }, { Location: '/api/tasks/' + record.id });
+      sendJson(res, 201, { data: record }, { Location: '/api/courses/' + record.id });
     },
     update: async (req, res, _url, id) => storage.transaction(async (records, save) => {
       const index = records.findIndex(record => record.id === id);
