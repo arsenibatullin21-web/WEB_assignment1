@@ -1,7 +1,47 @@
 [
-  {"id":"00000000-0000-4000-8000-000000000001","title":"Web Technologies","instructor":"Abzal Gabdullin","level":"intermediate","credits":5,"createdAt":"2026-12-15T00:00:00.000Z","updatedAt":"2026-12-15T00:00:00.000Z"},
-  {"id":"00000000-0000-4000-8000-000000000002","title":"Programming Fundamentals","instructor":"Aigerim Sadykova","level":"beginner","credits":4,"createdAt":"2026-12-15T00:00:00.000Z","updatedAt":"2026-12-15T00:00:00.000Z"},
-  {"id":"00000000-0000-4000-8000-000000000003","title":"Database Systems","instructor":"Marat Karimov","level":"intermediate","credits":5,"createdAt":"2026-12-15T00:00:00.000Z","updatedAt":"2026-12-15T00:00:00.000Z"},
-  {"id":"00000000-0000-4000-8000-000000000004","title":"Cloud Architecture","instructor":"Dana Omarova","level":"advanced","credits":6,"createdAt":"2026-12-15T00:00:00.000Z","updatedAt":"2026-12-15T00:00:00.000Z"},
-  {"id":"00000000-0000-4000-8000-000000000005","title":"Algorithms","instructor":"Serik Tulegenov","level":"advanced","credits":5,"createdAt":"2026-12-15T00:00:00.000Z","updatedAt":"2026-12-15T00:00:00.000Z"}
+  {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "title": "Programming Fundamentals",
+    "instructor": "Aigerim Sadykova",
+    "level": "beginner",
+    "credits": 4,
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "title": "Database Systems",
+    "instructor": "Marat Karimov",
+    "level": "intermediate",
+    "credits": 5,
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "title": "Cloud Architecture",
+    "instructor": "Dana Omarova",
+    "level": "advanced",
+    "credits": 6,
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000005",
+    "title": "Algorithms",
+    "instructor": "Serik Tulegenov",
+    "level": "advanced",
+    "credits": 5,
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "title": "Node.js",
+    "instructor": "Teacher",
+    "level": "beginner",
+    "credits": 4,
+    "id": "2f60906d-515a-4b8d-a8ea-96536c00d238",
+    "createdAt": "2026-12-20T10:28:45.039Z",
+    "updatedAt": "2026-12-20T10:28:45.039Z"
+  }
 ]

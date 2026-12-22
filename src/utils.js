@@ -27,7 +27,7 @@ async function parseBody(req) {
   // Собираем части запроса в одну строку.
   req.setEncoding('utf8');
   let text = '';
-  for await (const chunk of req) {
+  for await (const chunk of req) { //chunk 1: {"title": chunk 2: "Node.js",chunk 3: ,"credits":4}
     text += chunk;
   }
   let body;
